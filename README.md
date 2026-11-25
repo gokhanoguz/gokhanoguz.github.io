@@ -26,6 +26,20 @@ support pages are published here.
 
 ## Adding a new game
 
+### Dyslexia Reading Companion
+
+- https://gokhanoguz.github.io/reading-companion/
+- https://gokhanoguz.github.io/reading-companion/privacy.html
+- https://gokhanoguz.github.io/reading-companion/support.html
+
+The landing page links to the live Google Play listing. Add an App Store
+download link only after public iOS availability is verified (app ID
+`6835148156`); the last release configuration was manual.
+Screenshots in `reading-companion/images/` are web-sized WebP versions of
+native Android captures with an isolated example reader, not real child data.
+Keep the free/Plus descriptions and speech/billing privacy caveats consistent
+with the store listing and the privacy/support pages.
+
 ### Block Shift (Android)
 
 - https://gokhanoguz.github.io/block-shift/

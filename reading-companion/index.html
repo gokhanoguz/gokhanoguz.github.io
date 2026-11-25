@@ -4,58 +4,126 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dyslexia Reading Companion</title>
-  <meta name="description" content="A calm, offline-first reading companion for accessible reading practice.">
+  <meta name="description" content="Read, listen and practise with 200 stories in five languages, adjustable reading tools and no ads. Dyslexia Reading Companion is available on Google Play.">
+  <meta name="theme-color" content="#356874">
+  <link rel="canonical" href="https://gokhanoguz.github.io/reading-companion/">
+  <meta property="og:title" content="Dyslexia Reading Companion">
+  <meta property="og:description" content="Read comfortably. Practise gently. Explore 200 stories in five languages, with free core reading tools and optional Plus. Available on Google Play.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gokhanoguz.github.io/reading-companion/">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="wrap">
+  <div class="wrap landing">
     <header class="site">
-      <h1>Dyslexia Reading Companion</h1>
-      <p class="tagline">Read comfortably. Practise gently. See progress clearly.</p>
-      <nav class="site">
-        <a href="./" class="current">About</a>
+      <p class="brand">Dyslexia Reading Companion</p>
+      <nav class="site" aria-label="App information">
+        <a href="./" class="current" aria-current="page">About</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
       </nav>
     </header>
 
-    <p class="lede">
-      An offline-first reading companion for children and families, with
-      accessible display controls, read-aloud support, fluency practice,
-      comprehension activities, and a private parent-facing progress view.
-    </p>
+    <main>
+      <section class="hero" aria-labelledby="reading-title">
+        <div>
+          <p class="eyebrow">Available on Android</p>
+          <h1 id="reading-title">Read comfortably.<br>Practise gently.</h1>
+          <p class="lede">A calmer reading routine for children and families. Explore 200 stories in five languages, adjust the page to suit your reader, and practise at your own pace.</p>
+          <div class="store-links">
+            <a class="store-button" href="https://play.google.com/store/apps/details?id=com.sesla.readingcompanion">Get it on Google Play</a>
+            <a href="#screenshots">See the app</a>
+          </div>
+          <p class="download-note">Core reading is free. No ads or reading account. Optional Plus subscriptions for adults.</p>
+          <p class="download-note"><strong>iOS:</strong> coming to the App Store. The download link will be added when available.</p>
+        </div>
+        <figure class="hero-shot">
+          <a class="screenshot-link" href="images/reading.webp" aria-label="View larger screenshot: the reading screen">
+            <img src="images/reading.webp" width="720" height="1560" fetchpriority="high" decoding="async" alt="The Library story in a spacious reading view, with coloured word cues and controls for listening and repeated reading.">
+          </a>
+          <figcaption>More room for the words. Fewer distractions.</figcaption>
+        </figure>
+      </section>
 
-    <div class="feature-grid">
-      <div class="feature">
-        <h3>Five reading languages</h3>
-        <p>Turkish, Spanish, English, Brazilian Portuguese, and Swedish.</p>
-      </div>
-      <div class="feature">
-        <h3>Private by design</h3>
-        <p>No reading account, ads, behavioral tracking, or cloud reader profile. Optional parent-authorized billing is separate.</p>
-      </div>
-      <div class="feature">
-        <h3>Accessible reading</h3>
-        <p>Adjustable type, spacing, themes, highlighting, and device voices.</p>
-      </div>
-      <div class="feature">
-        <h3>Use your own text</h3>
-        <p>Import supported documents or a secure web page for local reading.</p>
-      </div>
-    </div>
+      <section class="page-section" id="screenshots" aria-labelledby="screenshots-title">
+        <p class="eyebrow">Take a closer look</p>
+        <h2 id="screenshots-title">Make the page your own. Then explore the story.</h2>
+        <p class="section-intro">Real Android app screens, using an example reader. Select any screenshot for a larger view.</p>
+        <ul class="gallery">
+          <li>
+            <figure>
+              <a class="screenshot-link" href="images/reading-options.webp" aria-label="View larger screenshot: reading options">
+                <img src="images/reading-options.webp" width="720" height="1560" loading="lazy" decoding="async" alt="Reading options with Lexend, Andika and OpenDyslexic fonts, syllable cue choices and text size controls.">
+              </a>
+              <figcaption><h3>Find a comfortable view</h3><p>Choose your font, text size, spacing and theme, with optional word and syllable support.</p></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <a class="screenshot-link" href="images/comprehension.webp" aria-label="View larger screenshot: comprehension questions">
+                <img src="images/comprehension.webp" width="720" height="1560" loading="lazy" decoding="async" alt="A quick comprehension question asks who went to the library, with three large answer buttons.">
+              </a>
+              <figcaption><h3>Pause for a quick question</h3><p>Short comprehension activities help readers think about what happened in the story.</p></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <a class="screenshot-link" href="images/story-order.webp" aria-label="View larger screenshot: story order activity">
+                <img src="images/story-order.webp" width="720" height="1560" loading="lazy" decoding="async" alt="Three events from the library visit can be rearranged before checking their story order.">
+              </a>
+              <figcaption><h3>Put the story together</h3><p>Reorder events to revisit the story. Activities are available with supported texts.</p></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </section>
 
-    <h2>Educational support, not diagnosis</h2>
-    <p>
-      The app supports reading practice and family routines. It is not a
-      medical device, diagnostic test, treatment, or replacement for
-      professional educational or clinical advice.
-    </p>
+      <section class="page-section" aria-labelledby="features-title">
+        <h2 id="features-title">A little support for your reading routine</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>Five reading languages</h3>
+            <p>200 built-in stories across Turkish, Spanish, English, Brazilian Portuguese, and Swedish.</p>
+          </div>
+          <div class="feature">
+            <h3>Stories ready offline</h3>
+            <p>Built-in stories and saved texts can be read offline. Listen with available device voices; voice availability varies by device and language.</p>
+          </div>
+          <div class="feature">
+            <h3>Bring your own text</h3>
+            <p>An adult can import supported text files, text-based PDFs or supported HTTPS pages. Scanned PDFs need text recognition elsewhere first.</p>
+          </div>
+          <div class="feature">
+            <h3>Reading data stays on your device</h3>
+            <p>No ads, reading account or cloud reader profile. Optional billing is separate. Optional read-along may use your device's online speech service, with permission. <a href="privacy.html">Read the privacy details</a>.</p>
+          </div>
+        </div>
+      </section>
 
-    <h2>Contact</h2>
-    <p>
-      Questions, accessibility feedback, or support:
-      <a href="mailto:m.gokhanoguz2@gmail.com">m.gokhanoguz2@gmail.com</a>.
-    </p>
+      <section class="page-section" aria-labelledby="free-title">
+        <h2 id="free-title">Start free. Add Plus if it fits your family.</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>Free core tools</h3>
+            <p>Reading, listening, word support and comprehension. Includes three successful imports per device per local day, one new repeated-reading session per day, one named reader profile and today's progress.</p>
+          </div>
+          <div class="feature">
+            <h3>Optional Reading Companion Plus</h3>
+            <p>Unlimited imports and repeated-reading practice, additional fluency activities, more reader profiles and full progress history, trends, stuck-word review and report export.</p>
+          </div>
+        </div>
+        <p class="section-intro">Monthly and annual subscriptions renew automatically unless cancelled. The store shows local prices and any eligible trial before purchase. Saved texts and existing reader profiles remain usable when Plus ends. <a href="support.html">Purchase, restore and cancellation help</a>.</p>
+      </section>
+
+      <aside class="notice" aria-labelledby="scope-title">
+        <h2 id="scope-title">Educational support, not diagnosis</h2>
+        <p>The app supports reading practice and family routines. It is not a medical device, diagnostic test, treatment, or replacement for professional educational or clinical advice.</p>
+      </aside>
+
+      <section class="page-section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Questions or feedback?</h2>
+        <p>For accessibility feedback, language corrections or help getting started, <a href="support.html">visit Support</a> or email <a href="mailto:m.gokhanoguz2@gmail.com">m.gokhanoguz2@gmail.com</a>.</p>
+      </section>
+    </main>
 
     <footer class="site">
       <a href="privacy.html">Privacy Policy</a> ·
