@@ -26,6 +26,7 @@ support pages are published here.
 - https://gokhanoguz.github.io/sesla/pt-br/ → Sesla's Brazilian Portuguese Android AAC walkthrough. iOS offers Speech Practice only.
 - https://gokhanoguz.github.io/sesla/es-mx/ → Mexican Spanish Android AAC demo.
 - https://gokhanoguz.github.io/sesla/tr/ → Turkish Android AAC demo with device speech and captions.
+- https://gokhanoguz.github.io/sesla/sv/ → Swedish Speech Practice picture-naming demo.
 
 ## Adding a new game
 
