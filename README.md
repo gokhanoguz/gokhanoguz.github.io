@@ -32,9 +32,9 @@ support pages are published here.
 - https://gokhanoguz.github.io/reading-companion/privacy.html
 - https://gokhanoguz.github.io/reading-companion/support.html
 
-The landing page links to the live Google Play listing. Add an App Store
-download link only after public iOS availability is verified (app ID
-`6835148156`); the last release configuration was manual.
+The studio and app landing pages link directly to the
+[App Store](https://apps.apple.com/app/id6835148156) and
+[Google Play](https://play.google.com/store/apps/details?id=com.sesla.readingcompanion).
 Screenshots in `reading-companion/images/` are web-sized WebP versions of
 native Android captures with an isolated example reader, not real child data.
 Keep the free/Plus descriptions and speech/billing privacy caveats consistent
