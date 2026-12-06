@@ -23,6 +23,7 @@ support pages are published here.
 - https://gokhanoguz.github.io/                          → studio landing
 - https://gokhanoguz.github.io/deckstiny/privacy.html    → Deckstiny privacy
 - https://gokhanoguz.github.io/deckstiny/support.html    → Deckstiny support
+- https://gokhanoguz.github.io/sesla/pt-br/ → Sesla's Brazilian Portuguese Android AAC walkthrough. iOS offers Speech Practice only.
 
 ## Adding a new game
 

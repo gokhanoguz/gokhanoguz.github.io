@@ -21,27 +21,25 @@
     </header>
 
     <dl class="meta">
-      <dt>Effective date</dt><dd>29 April 2026</dd>
-      <dt>Last updated</dt><dd>29 April 2026</dd>
+      <dt>Effective date</dt><dd>6 December 2026</dd>
+      <dt>Last updated</dt><dd>6 December 2026</dd>
       <dt>Operator</dt><dd>Gökhan Oğuz, independent developer</dd>
       <dt>Contact</dt><dd><a href="mailto:m.gokhanoguz2@gmail.com">m.gokhanoguz2@gmail.com</a></dd>
     </dl>
 
     <p class="lede">
-      Short version: Sesla is an AAC (augmentative and alternative
-      communication) app that runs entirely on your device. There is
-      no account, no cloud sync, no analytics, no ads, and no
-      advertising identifier. The only thing that ever leaves your
-      device is the in-app purchase confirmation we need to remember
-      that you bought Sesla Plus.
+      Sesla has no accounts, ads, or cloud sync. Your communication board
+      stays on your device. This update explains optional usage statistics,
+      subscription processing, and speech features that use system services.
     </p>
 
     <h2>1. Data we store on your device</h2>
     <p>
       Sesla uses a local database on your device to keep your boards,
       symbols, profiles, sentence history, voice and language
-      preferences, and your subscription state. This data lives only on
-      the device and is never transmitted to any server we operate.
+      preferences, and a local copy of your subscription state. We do not
+      send your profile, custom symbols, or sentence history with analytics
+      or purchase events.
     </p>
 
     <h2>2. Sign-in, accounts, and cloud sync</h2>
@@ -84,8 +82,11 @@
 
     <h2>5. Camera, microphone, photos</h2>
     <p>
-      Sesla does not request access to your microphone, contacts, or
-      location. If you choose to add a custom symbol from a photo (a
+      Speech Practice can request microphone access when you choose to
+      record or use speech recognition. Recognition uses your device's speech
+      service; depending on the device and its settings, the service may
+      process audio online. We do not send recordings to our analytics
+      provider. If you choose to add a custom symbol from a photo (a
       Sesla Plus feature), the app will ask for permission to read the
       single image you select. The image is stored only on your device,
       never uploaded.
@@ -102,21 +103,26 @@
       <li><strong>RevenueCat</strong> — purchase management. Receives an
         anonymous app-installation identifier and store-issued purchase
         metadata.</li>
-      <li><strong>System text-to-speech</strong> — Apple AVSpeech /
-        Android TextToSpeech, governed by the OS vendor.</li>
+      <li><strong><a href="https://posthog.com/privacy">PostHog</a></strong> —
+        optional usage statistics are enabled by default and can be turned
+        off in Settings. Events include app opens, setup steps, features
+        opened, and purchase attempts, with an installation identifier,
+        timestamps, app language, and device/app information. Approximate
+        location can be inferred from the network connection. These events
+        do not include your messages, photos, or audio. Session replay is off.</li>
+      <li><strong>System speech services</strong> — text-to-speech and
+        optional speech recognition are governed by the service provider.</li>
     </ul>
     <p>
-      We do <strong>not</strong> use Firebase Analytics, Firebase
-      Crashlytics, AdMob, Facebook SDK, or any third-party analytics or
-      advertising SDK. The app contains no ads.
+      Sesla contains no ads and does not use advertising identifiers.
     </p>
 
     <h2>7. Children</h2>
     <p>
       Sesla is designed for non-speaking children, adolescents, and
       adults, used together with a parent, caregiver, or speech-language
-      professional. The app does not collect personal information about
-      the user. There is no account, no sign-in, no in-app
+      professional. Usage statistics can be disabled in Settings. There
+      is no account, no sign-in, no in-app
       communication, and no shared content. Purchases require the
       device's standard parental-approval mechanism.
     </p>
@@ -132,8 +138,10 @@
 
     <h2>9. Data retention</h2>
     <p>
-      We do not store any of your personal data on our servers because
-      we do not have any. RevenueCat retains purchase records for as
+      Removing the app clears its local data but does not delete events
+      already sent to PostHog or store purchase records. For questions
+      about these records, use the contact address below.
+      RevenueCat retains purchase records for as
       long as needed to honor "Restore Purchases" and to meet tax/audit
       obligations.
     </p>
@@ -142,8 +150,7 @@
     <p>
       Purchase processing happens on Apple and Google infrastructure
       worldwide. RevenueCat operates infrastructure in the United
-      States. Both publish details of their sub-processors and
-      locations.
+      States. Usage events are sent to PostHog's EU cloud.
     </p>
 
     <h2>11. Security</h2>

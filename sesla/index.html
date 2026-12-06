@@ -10,6 +10,8 @@
 <meta property="og:description" content="AAC communication board + daily Speech Practice, in one app on Android. Speech Practice also available on iOS. First-class support for five languages: English, Turkish, Spanish, Swedish, and Brazilian Portuguese." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://gokhanoguz.github.io/sesla/" />
+<link rel="alternate" hreflang="pt-BR" href="https://gokhanoguz.github.io/sesla/pt-br/" />
+<link rel="alternate" hreflang="x-default" href="https://gokhanoguz.github.io/sesla/" />
 <style>
   :root {
     --bg: #fafaf7;
@@ -69,7 +71,7 @@
     overflow: hidden;
     background: var(--surface);
   }
-  .lang-toggle button {
+  .lang-toggle button, .lang-toggle a {
     background: transparent;
     border: 0;
     color: var(--ink-soft);
@@ -78,14 +80,15 @@
     padding: 6px 14px;
     cursor: pointer;
     line-height: 1;
+    text-decoration: none;
   }
   .lang-toggle button[aria-pressed="true"] {
     background: var(--accent);
     color: var(--accent-ink);
   }
-  .lang-toggle button:focus-visible {
+  .lang-toggle :focus-visible {
     outline: 2px solid var(--accent);
-    outline-offset: 2px;
+    outline-offset: -2px;
   }
 
   main { max-width: 980px; margin: 0 auto; padding: 24px 24px 96px; }
@@ -253,6 +256,7 @@
     <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
     <button type="button" data-set-lang="tr" aria-pressed="false">TR</button>
     <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+    <a lang="pt-BR" hreflang="pt-BR" href="pt-br/" aria-label="Português do Brasil">PT-BR</a>
   </div>
 </header>
 
@@ -469,9 +473,9 @@
           <span data-lang="es">Privacidad por defecto</span>
         </h3>
         <p>
-          <span data-lang="en">No accounts, no cloud sync, no analytics. Your data — including practice recordings — stays on the device. Period.</span>
-          <span data-lang="tr">Hesap yok, bulut senkronizasyonu yok, analitik yok. Pratik kayıtları dahil verileriniz cihazda kalır. Nokta.</span>
-          <span data-lang="es">Sin cuentas, sin sincronización en la nube, sin analíticas. Tus datos — incluidas las grabaciones de práctica — se quedan en el dispositivo. Punto.</span>
+          <span data-lang="en">No account or ads. Usage statistics do not include what you say or type. You can turn them off in Settings.</span>
+          <span data-lang="tr">Hesap veya reklam yok. Kullanım istatistikleri söylediklerinizi ya da yazdıklarınızı içermez. İstatistikleri Ayarlar’dan kapatabilirsiniz.</span>
+          <span data-lang="es">Sin cuentas ni anuncios. Las estadísticas de uso no incluyen lo que dices o escribes. Puedes desactivarlas en Ajustes.</span>
         </p>
       </div>
     </div>
