@@ -74,7 +74,6 @@ footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line);
 }
 .store-button:hover { background: #ffd589; }
 .download-note { margin: 12px 0; color: var(--muted); font-size: .9rem; }
-.ios-status { max-width: 38rem; color: var(--muted); font-size: .9rem; }
 .hero-shot { width: 100%; max-width: 300px; margin: 0 auto; }
 .hero-shot figcaption { margin-top: 12px; color: var(--muted); font-size: .85rem; text-align: center; }
 .screenshot-link {

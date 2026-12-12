@@ -44,19 +44,20 @@ native Android captures with an isolated example reader, not real child data.
 Keep the free/Plus descriptions and speech/billing privacy caveats consistent
 with the store listing and the privacy/support pages.
 
-### Block Shift (Android)
+### Block Shift (iOS and Android)
 
 - https://gokhanoguz.github.io/block-shift/
 - https://gokhanoguz.github.io/block-shift/privacy.html
 - https://gokhanoguz.github.io/block-shift/support.html
 - https://gokhanoguz.github.io/block-shift/terms.html
 
+The studio and game pages link to the [App Store](https://apps.apple.com/app/id6827924493)
+and [Google Play](https://play.google.com/store/apps/details?id=dev.gokhanoguz.block_shift).
 These pages distinguish SDK-free Android28/iOS30 from SDK-enabled Android
 advertising/purchase versions and private tests. The owner approved publication
 of the November8 disclosures and deletion-request instructions ahead of the
-monetized release. Website publication does not announce a public Android rollout;
-that app submission remains separately controlled.
-App-store availability depends on Google Play review and rollout status.
+monetized release. These disclosures do not announce a public rollout of the
+monetized Android build.
 
 1. Create a new folder `<game-slug>/`.
 2. Copy `deckstiny/privacy.html` and `deckstiny/support.html` as templates.
